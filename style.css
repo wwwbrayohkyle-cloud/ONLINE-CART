@@ -1,0 +1,78 @@
+#cart-items::-webkit-scrollbar,
+#auth-modal::-webkit-scrollbar {
+    width: 5px;
+}
+
+#cart-items::-webkit-scrollbar-thumb,
+#auth-modal::-webkit-scrollbar-thumb {
+    background: #e5e7eb;
+    border-radius: 10px;
+}
+
+/* State for the selected size button */
+.selected-size {
+    background-color: #4f46e5 !important;
+    color: white !important;
+    border-color: #4f46e5 !important;
+    transform: scale(1.05);
+}
+
+/* Enhanced hover transition for product cards */
+.product-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================
+   2. AUTH & PROFILE MODAL STYLES
+   ========================================== */
+
+/* Glassmorphism effect for the background */
+#auth-modal, #profile-modal {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px); /* Safari support */
+}
+
+/* Smooth modal entry animation */
+#auth-modal > div, #profile-modal > div {
+    animation: modalSlideUp 0.3s ease-out forwards;
+}
+
+@keyframes modalSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Tab transitions for Login/Register */
+#tab-login, #tab-register {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Input field focus glow */
+input:focus {
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+/* Profile Initial shadow */
+#profile-initial {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* ==========================================
+   3. UTILITY CLASSES
+   ========================================== */
+
+/* Prevent background scrolling when a modal is open */
+.body-lock {
+    overflow: hidden;
+}
